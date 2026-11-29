@@ -7,7 +7,7 @@ Add-in Market is an Autodesk Fusion add-in that provides a curated in-app market
 Before you install and run this add-in, confirm that you have the following:
 
 - **Autodesk Fusion** (any current subscription tier) with Python add-in support enabled
-- **Windows 10/11** or **macOS**
+- **Windows 11** or **macOS**
 - An active internet connection (required for downloading add-ins)
 
 ## Installation
